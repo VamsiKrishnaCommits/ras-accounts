@@ -1,0 +1,38 @@
+{
+  "Chocolate Cake": {
+    "ingredients": [
+      [
+        "maida",
+        15.0
+      ],
+      [
+        "curd",
+        20.0
+      ],
+      [
+        "cocoa powder",
+        25.0
+      ],
+      [
+        "extras",
+        50.0
+      ],
+      [
+        "whipping cream",
+        145.0
+      ],
+      [
+        "compound",
+        300.0
+      ],
+      [
+        "cleaning",
+        20.0
+      ]
+    ],
+    "labour_per_hour": 100.0,
+    "hours": 4.0,
+    "quantity": 1,
+    "profit_margin": 20.0
+  }
+}

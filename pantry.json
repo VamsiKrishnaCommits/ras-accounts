@@ -1,0 +1,27 @@
+{
+  "maida": {
+    "qty": 1985.0,
+    "unit": "g",
+    "min": 500.0
+  },
+  "curd": {
+    "qty": 500.0,
+    "unit": "ml",
+    "min": 100.0
+  },
+  "cocoa powder": {
+    "qty": 350.0,
+    "unit": "g",
+    "min": 100.0
+  },
+  "whipping cream": {
+    "qty": 500.0,
+    "unit": "ml",
+    "min": 200.0
+  },
+  "compound": {
+    "qty": 1000.0,
+    "unit": "g",
+    "min": 500.0
+  }
+}
